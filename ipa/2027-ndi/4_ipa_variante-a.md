@@ -8,13 +8,14 @@ Hitobito: Feature Gates in der Applikation verwalten
 
 ### Beschreibung
 
-In Hitobito werden Einstellungen und Feature-Schalter (sog. Feature Gates) zentral in der Datei `config/settings.yml`
+In Hitobito werden Einstellungen und Feature Gates zentral in der Datei `config/settings.yml`
 verwaltet. Jede Änderung erfordert ein neues Deployment, und bei einer Multi-Tenancy-Installation gelten die
 Einstellungen für alle Tenants gleichermassen.
-Mit dieser IPA wird ermöglicht, ausgewählte Feature Gates in der Datenbank zu übersteuern. Über eine neue Ansicht in
-der Applikation kann der Root-User festlegen, ob ein Feature Gate aktiviert, deaktiviert oder gemäss globaler
-Einstellung gesetzt ist (entspricht dem Wert im `settings.yml`. Die Änderung ist sofort und ohne Neustart der 
-Applikation wirksam.
+Mit dieser IPA wird ermöglicht, ausgewählte Feature Gates in der Datenbank zu übersteuern. Dafür wird ein neues
+Web-Interface im Bereich "Einstellungen" erstellt, welches vorläufig nur dem Root-User ("Super-Admin") zugänglich ist.
+Darin sieht der Root-User alle übersteuerbaren Feature Gates und kann pro Feature Gate festlegen, ob es aktiviert,
+deaktiviert oder gemäss globaler Einstellung gesetzt ist (entspricht dem Wert in der `settings.yml`). Die Änderung ist
+sofort und ohne Neustart der Applikation wirksam.
 
 ## Detailbeschrieb
 
